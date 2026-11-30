@@ -9,7 +9,7 @@ HTML5, CSS3, Bootstrap 5.3.3, Bootstrap Icons, Vanilla JavaScript, Git & GitHub.
 | Name | Roll No | GitHub | Responsibility |
 |---|---|---|---|
 | Sagar Guriro | BSE-24S-002 | your-github-username | Team Lead: Home, Events, Event Details pages, shared CSS |
-| Teammate Name | BSE-24S-XXX | teammate-github | Societies, Register, Contact pages, forms.js |
+| Sujal Nenwani | BSE-24S-014 | teammate-github | Societies, Register, Contact pages, forms.js |
 
 ## Features
 - 6 pages: Home, Events, Event Details, Societies, Register, Contact
